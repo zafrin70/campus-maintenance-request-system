@@ -1,5 +1,3 @@
--- Campus Maintenance Request System (CMRS) - database setup
--- Import this file in phpMyAdmin (Import tab). It creates the database and 3 tables.
 
 CREATE DATABASE IF NOT EXISTS cmrs_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE cmrs_db;
@@ -45,5 +43,3 @@ CREATE TABLE IF NOT EXISTS request_history (
     CONSTRAINT fk_hist_user FOREIGN KEY (updated_by) REFERENCES users(user_id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
--- NOTE: No administrator is created here on purpose (no default password).
--- Create the first admin by opening http://localhost/cmrs/setup_admin.php once, then delete that file.
